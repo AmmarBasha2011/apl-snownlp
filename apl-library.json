@@ -2,7 +2,7 @@
   "name": "snownlp",
   "package": "snownlp",
   "version": "1.0.0",
-  "title": "مكتبة snownlp — مكتبة snownlp للغة APL للغة APL",
+  "title": "مكتبة snownlp للغة APL",
   "description": "مكتبة snownlp للغة APL. كلمات عربية للغة APL تلف حزمة snownlp.",
   "entry": "snownlp_funcs.py",
   "license": "PSF-2.0",
