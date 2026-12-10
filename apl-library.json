@@ -1,20 +1,20 @@
 {
-  "name": "snownlp",
-  "package": "snownlp",
-  "version": "1.0.0",
-  "title": "مكتبة snownlp للغة APL",
-  "description": "مكتبة snownlp للغة APL. كلمات عربية للغة APL تلف حزمة snownlp.",
-  "entry": "snownlp_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "snownlp"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "snownlp"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-snownlp"
+ "name": "snownlp",
+ "package": "snownlp",
+ "version": "1.0.0",
+ "title": "مكتبة snownlp للغة APL",
+ "description": "معالجة النصوص الصينية بأسماء عربية: التصنيف والتقطيع والمشاعر.",
+ "entry": "snownlp_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "snownlp"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "snownlp"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-snownlp"
 }
